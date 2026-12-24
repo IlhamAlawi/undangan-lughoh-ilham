@@ -1,0 +1,156 @@
+<!DOCTYPE html> 
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f3ec">
+  <meta name="description" content="Undangan pernikahan — sebuah hari istimewa yang ingin kami rayakan bersama Anda.">
+  <title>The Wedding of Lughoh & Ilham </title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Italianno&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page-loader" id="pageLoader" aria-hidden="true"><span class="loader-mark">L <i>&</i> I</span></div>
+
+  <audio id="backgroundMusic" loop preload="none">
+    <!-- Ganti dengan file musik milik Anda: assets/music/background.mp3 -->
+    <source src="assets/music/background.mp3" type="audio/mpeg">
+  </audio>
+
+  <button class="music-toggle" id="musicToggle" aria-label="Putar musik" title="Musik"><span class="music-icon">♫</span><span class="music-label">Putar musik</span></button>
+
+  <main>
+    <section class="cover" id="cover">
+      <div class="cover-shade"></div>
+      <div class="cover-frame"></div>
+      <div class="cover-content">
+        <p class="eyebrow light">THE WEDDING CELEBRATION OF</p>
+        <h1 class="cover-names">Lughoh <span>&</span> Ilham</h1>
+        <div class="gold-rule"></div>
+        <p class="cover-date">MINGGU, 21 DESEMBER 2027</p>
+        <p class="cover-to">Kepada Yth.<br><strong id="guestName">Bapak/Ibu/Saudara/i</strong></p>
+        <button class="button button-gold" id="openInvitation">Buka Undangan <span>↗</span></button>
+      </div>
+      <p class="cover-bottom">WITH LOVE, WE INVITE YOU TO CELEBRATE</p>
+    </section>
+
+    <div id="invitationContent" class="invitation-content" hidden>
+      <nav class="top-nav" aria-label="Navigasi undangan">
+        <a href="#home" class="nav-brand">L <span>&</span> I</a>
+        <div class="nav-links">
+          <a href="#couple">Mempelai</a><a href="#event">Acara</a><a href="#gallery">Galeri</a><a href="#rsvp">RSVP</a>
+        </div>
+      </nav>
+
+      <section class="intro section" id="home">
+        <p class="arabic-text">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+        <p class="eyebrow">BISMILLAHIRRAHMANIRRAHIM</p>
+        <span class="ornament">✧</span>
+        <h2 class="section-title">Assalamu’alaikum<br><em>Warahmatullahi Wabarakatuh</em></h2>
+        <p class="intro-copy">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami. Merupakan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+        <blockquote class="quran">
+         <p class="arabic-text quran-arabic" dir="rtl">
+           وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنْفُسِكُمْ
+           أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم
+           مَّوَدَّةً وَرَحْمَةً
+         </p>
+
+         <p>
+           “Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia
+            menciptakan pasangan-pasangan untukmu ...”
+         </p>
+
+         <cite>QS. Ar-Rum: 21</cite>
+        </blockquote>
+      </section>
+
+      <section class="couple section" id="couple">
+        <p class="eyebrow">TWO SOULS, ONE BEAUTIFUL JOURNEY</p>
+        <h2 class="section-title">Mempelai</h2>
+        <div class="couple-grid">
+          <article class="person reveal">
+            <div class="portrait portrait-groom" role="img" aria-label="Foto mempelai pria"></div>
+            <p class="person-role">THE GROOM</p><h3>Muhammad Ilham Alawi</h3>
+            <p class="person-desc">Putra pertama dari<br>Bapak Ahmad & Ibu Siti</p>
+          </article>
+          <div class="ampersand">&</div>
+          <article class="person reveal">
+            <div class="portrait portrait-bride" role="img" aria-label="Foto mempelai wanita"></div>
+            <p class="person-role">THE BRIDE</p><h3>Lughoh Khofifah</h3>
+            <p class="person-desc">Putri kedua dari<br>Bapak Hendra & Ibu Ratna</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="quote-band">
+        <div class="quote-inner"><span>“</span><p>Cinta bukan tentang saling memandang, melainkan bersama-sama melihat ke arah yang sama.</p><small>A JOURNEY TO FOREVER</small></div>
+      </section>
+
+      <section class="event section" id="event">
+        <p class="eyebrow">SAVE THE DATE</p><h2 class="section-title">Hari Bahagia Kami</h2>
+        <p class="section-subtitle">Dengan penuh rasa syukur, kami mengundang Anda untuk hadir dalam rangkaian acara pernikahan kami.</p>
+        <div class="date-card">
+          <p class="date-month">DESEMBER</p><div class="date-line"></div>
+          <div class="date-number">21</div><p class="date-day">MINGGU · 2027</p>
+        </div>
+        <div class="event-grid">
+          <article class="event-card"><span class="event-icon">✧</span><p class="event-label">AKAD NIKAH</p><h3>08.00 – 10.00 WIB</h3><p>Minggu, 21 Desember 2027</p><div class="small-rule"></div><p class="event-place">Kediaman Mempelai Wanita<br>Jl. Melati No. 10, Kota Anda</p></article>
+          <article class="event-card"><span class="event-icon">✧</span><p class="event-label">RESEPSI</p><h3>11.00 – 14.00 WIB</h3><p>Minggu, 21 Desember 2027</p><div class="small-rule"></div><p class="event-place">Kediaman Mempelai Wanita<br>Jl. Melati No. 10, Kota Anda</p></article>
+        </div>
+        <div class="countdown-wrap"><p class="eyebrow">COUNTING DOWN TO OUR DAY</p><div class="countdown" id="countdown"><div><strong id="days">00</strong><span>Hari</span></div><i>:</i><div><strong id="hours">00</strong><span>Jam</span></div><i>:</i><div><strong id="minutes">00</strong><span>Menit</span></div><i>:</i><div><strong id="seconds">00</strong><span>Detik</span></div></div></div>
+        <a class="button button-outline" href="https://maps.google.com/?q=-6.200000,106.816666" target="_blank" rel="noopener">Lihat Lokasi di Google Maps ↗</a>
+      </section>
+
+      <section class="gallery section" id="gallery">
+        <p class="eyebrow">A GLIMPSE OF OUR STORY</p><h2 class="section-title">Our Moments</h2>
+        <p class="section-subtitle">Beberapa cerita kecil yang menjadi bagian dari perjalanan kami.</p>
+        <div class="gallery-grid">
+          <button class="gallery-item gallery-one" data-full="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85" aria-label="Lihat foto 1"></button>
+          <button class="gallery-item gallery-two" data-full="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=1600&q=85" aria-label="Lihat foto 2"></button>
+          <button class="gallery-item gallery-three" data-full="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1600&q=85" aria-label="Lihat foto 3"></button>
+          <button class="gallery-item gallery-four" data-full="https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1600&q=85" aria-label="Lihat foto 4"></button>
+        </div>
+        <p class="photo-note">Foto di atas adalah gambar contoh. Ganti dengan foto pribadi Anda.</p>
+      </section>
+
+      <section class="rsvp section" id="rsvp">
+        <p class="eyebrow">KINDLY REPLY</p><h2 class="section-title">Konfirmasi Kehadiran</h2>
+        <p class="section-subtitle">Besar harapan kami Anda dapat hadir dan menjadi bagian dari hari bahagia ini.</p>
+        <form id="rsvpForm" class="rsvp-form">
+          <label>Nama lengkap<input type="text" id="rsvpName" placeholder="Masukkan nama Anda" required></label>
+          <label>Jumlah tamu<select id="guestCount"><option value="1">1 orang</option><option value="2">2 orang</option><option value="3">3 orang</option><option value="4">4 orang</option></select></label>
+          <label>Konfirmasi kehadiran<select id="attendance"><option value="Hadir">Dengan senang hati, hadir</option><option value="Tidak dapat hadir">Mohon maaf, tidak dapat hadir</option></select></label>
+          <label>Ucapan & doa<textarea id="guestMessage" rows="3" placeholder="Tuliskan ucapan atau doa (opsional)"></textarea></label>
+          <button class="button button-dark" type="submit">Kirim Konfirmasi via WhatsApp ↗</button>
+          <p class="form-note">Konfirmasi akan dikirim melalui WhatsApp Anda.</p>
+        </form>
+      </section>
+
+      <section class="gift section" id="gift">
+        <p class="eyebrow">A TOKEN OF LOVE</p><h2 class="section-title">Wedding Gift</h2>
+        <p class="section-subtitle">Doa restu Anda merupakan hadiah terindah bagi kami. Namun, apabila ingin berbagi tanda kasih, dapat melalui informasi berikut.</p>
+        <div class="bank-card"><span class="bank-name">BANK BCA</span><p class="account-number" id="accountNumber">1234567890</p><p>a.n. Lughoh Khofifah</p><button class="copy-button" id="copyAccount">Salin Nomor Rekening</button></div>
+        <p class="gift-thanks" id="copyFeedback" aria-live="polite"></p>
+      </section>
+
+      <section class="closing section">
+        <span class="ornament">✧</span>
+        <p class="eyebrow">WITH LOVE AND GRATITUDE</p><p class="arabic-text closing-arabic" dir="rtl">
+         بَارَكَ اللَّهُ لَكُمَا وَبَارَكَ عَلَيْكُمَا
+         وَجَمَعَ بَيْنَكُمَا فِي خَيْرٍ     
+        </p>
+        <p class="closing-copy">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Anda berkenan hadir untuk memberikan doa restu.</p>
+        <p class="closing-salam">Wassalamu’alaikum<br>Warahmatullahi Wabarakatuh</p>
+        <h2 class="signature">Lughoh <span>&</span> Ilham </h2>
+        <p class="eyebrow">21 · 12 · 2027</p>
+      </section>
+      <footer>MADE WITH LOVE · LUGHOH & ILHAM </footer>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true"><button id="closeLightbox" aria-label="Tutup foto">×</button><img id="lightboxImage" alt="Foto galeri"></div>
+  <script src="js/script.js"></script>
+</body>
+</html>

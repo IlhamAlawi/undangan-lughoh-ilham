@@ -1,0 +1,1 @@
+Letakkan foto milik Anda di folder ini. Lihat README.md untuk petunjuk mengganti URL gambar.

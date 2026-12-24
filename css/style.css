@@ -1,0 +1,139 @@
+ :root {
+  --ivory:#f7f3ec; --paper:#fffdf9; --beige:#e8dfd1; --gold:#b89b6a;
+  --gold-dark:#987b4d; --ink:#51483f; --muted:#8b8175; --line:#ded4c5;
+  --serif:"Cormorant Garamond", Georgia, serif; --sans:"DM Sans", Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:75px}
+body{background:var(--ivory);color:var(--ink);font-family:var(--sans);font-size:14px;font-weight:300;line-height:1.8}
+button,input,select,textarea{font:inherit}
+button,a{-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+.page-loader{position:fixed;inset:0;background:var(--ivory);z-index:1000;display:grid;place-items:center;transition:opacity .5s,visibility .5s}
+.page-loader.hide{opacity:0;visibility:hidden}
+.loader-mark{font:38px var(--serif);letter-spacing:4px;color:var(--gold)}
+.loader-mark i{font-family:serif;font-size:24px}
+.cover{min-height:100svh;position:relative;display:grid;place-items:center;text-align:center;color:white;background:#65594d url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=90") center/cover no-repeat;padding:50px 22px}
+.cover-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(37,31,26,.42),rgba(37,31,26,.58))}
+.cover-frame{position:absolute;inset:20px;border:1px solid rgba(232,213,177,.7);pointer-events:none}
+.cover-content{position:relative;z-index:1;max-width:650px}
+.eyebrow{font-size:9px;letter-spacing:3px;color:var(--gold-dark);font-weight:600}
+.eyebrow.light{color:#eee1ca}
+.cover-names{font:clamp(58px,12vw,104px)/.95 var(--serif);font-weight:400;margin:24px 0 28px;letter-spacing:-2px}
+.cover-names span,.signature span{font-style:italic;color:#d9c39a}
+.gold-rule{height:1px;width:70px;background:#d9c39a;margin:0 auto 22px}
+.cover-date{font-size:10px;letter-spacing:3px}
+.cover-to{font-size:12px;line-height:1.8;margin:50px 0 18px;color:#f3eee7}
+.cover-to strong{font-weight:500}
+.button{display:inline-flex;align-items:center;justify-content:center;gap:18px;padding:13px 23px;border:1px solid transparent;font-size:10px;letter-spacing:1.3px;text-transform:uppercase;cursor:pointer;transition:.25s}
+.button-gold{background:#c5ad82;color:#352d24}.button-gold:hover{background:#e0cfad;transform:translateY(-2px)}
+.cover-bottom{position:absolute;bottom:32px;z-index:1;font-size:8px;letter-spacing:2.5px;color:#eee1ca}
+.music-toggle{position:fixed;z-index:30;right:18px;bottom:18px;border:1px solid var(--gold);background:rgba(255,253,249,.94);color:var(--ink);border-radius:30px;padding:9px 14px;display:flex;align-items:center;gap:8px;cursor:pointer;box-shadow:0 5px 25px #55452a16}
+.music-icon{font-size:17px;color:var(--gold-dark)}.music-toggle.playing .music-icon{animation:spin 4s linear infinite}
+.music-label{font-size:9px;letter-spacing:.5px}
+@keyframes spin{to{transform:rotate(360deg)}}
+[hidden]{display:none!important}
+.top-nav{height:64px;position:sticky;top:0;z-index:20;background:rgba(247,243,236,.94);backdrop-filter:blur(12px);border-bottom:1px solid #ded4c580;display:flex;align-items:center;justify-content:space-between;padding:0 max(22px,calc((100vw - 1050px)/2))}
+.nav-brand{font:25px var(--serif);letter-spacing:1px}.nav-brand span{color:var(--gold)}
+.nav-links{display:flex;gap:25px}.nav-links a{font-size:9px;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}.nav-links a:hover{color:var(--gold-dark)}
+.section{padding:100px 22px;text-align:center}
+.intro{max-width:760px;margin:auto;padding-top:110px;padding-bottom:110px}
+.ornament{display:block;color:var(--gold);font-size:26px;margin:18px 0}
+.section-title{font:clamp(39px,7vw,58px)/1.08 var(--serif);font-weight:400;color:var(--ink);margin:13px 0 22px}
+.section-title em{font-size:.7em;font-weight:400}
+.intro-copy,.section-subtitle{max-width:570px;margin:0 auto;color:var(--muted);font-size:12px;line-height:2}
+.quran{max-width:510px;margin:38px auto 0;padding:22px 25px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font:italic 19px/1.6 var(--serif);color:#75634c}
+.quran cite{display:block;font:9px var(--sans);letter-spacing:2px;margin-top:12px;color:var(--gold-dark)}
+.couple{background:var(--paper)}
+.couple-grid{max-width:800px;margin:45px auto 0;display:grid;grid-template-columns:1fr 70px 1fr;align-items:center}
+.person h3{font:36px var(--serif);font-weight:500;margin:8px 0}
+.person-role{font-size:8px;letter-spacing:3px;color:var(--gold-dark);margin-top:16px}
+.person-desc{font-size:11px;color:var(--muted);line-height:1.9}
+.portrait{width:min(100%,260px);aspect-ratio:4/5;margin:auto;background-size:cover;background-position:center;border-radius:140px 140px 4px 4px;box-shadow:0 15px 40px #4c3c2512}
+.portrait-groom{background-image:url("file:///D:/TITIP%20ILHAM/wedding-invitation/assets/images/pengantin-pria.jpeg")}
+.portrait-bride{background-image:url("file:///D:/TITIP%20ILHAM/wedding-invitation/assets/images/pengantin-wanita.jpg")}
+.ampersand{font:italic 45px var(--serif);color:var(--gold)}
+.quote-band{padding:80px 22px;background:#e9e0d3;text-align:center}
+.quote-inner{max-width:600px;margin:auto}.quote-inner span{font:65px var(--serif);color:var(--gold);line-height:.8}.quote-inner p{font:italic 27px/1.35 var(--serif);color:#67594a}.quote-inner small{display:block;margin-top:22px;font-size:8px;letter-spacing:3px;color:#8d7a60}
+.date-card{width:190px;margin:45px auto 40px;padding:18px 20px;border-top:1px solid var(--gold);border-bottom:1px solid var(--gold)}
+.date-month,.date-day{font-size:9px;letter-spacing:3px}.date-line{height:1px;background:var(--line);margin:8px 0}.date-number{font:86px/.95 var(--serif);color:var(--gold-dark)}
+.event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;max-width:760px;margin:0 auto 55px}
+.event-card{background:var(--paper);padding:35px 20px;border:1px solid var(--line)}
+.event-icon{font-size:22px;color:var(--gold)}.event-label{font-size:9px;letter-spacing:3px;color:var(--gold-dark);margin:12px 0}
+.event-card h3{font:29px var(--serif);font-weight:500}.event-card p{font-size:10px;color:var(--muted)}
+.small-rule{height:1px;width:35px;background:var(--gold);margin:20px auto}
+.event-card .event-place{line-height:1.9}
+.countdown-wrap{margin:0 auto 32px}.countdown{display:flex;justify-content:center;align-items:center;gap:clamp(10px,3vw,28px);margin:20px 0 30px}
+.countdown div{display:flex;flex-direction:column;min-width:48px}.countdown strong{font:clamp(30px,6vw,43px) var(--serif);font-weight:500;color:var(--gold-dark)}.countdown span{font-size:8px;letter-spacing:1px;color:var(--muted)}.countdown>i{font:25px var(--serif);color:var(--gold)}
+.button-outline{border-color:var(--gold);color:var(--gold-dark)}.button-outline:hover{background:var(--gold);color:white}
+.gallery{background:var(--paper)}
+.gallery-grid{max-width:850px;margin:40px auto 12px;display:grid;grid-template-columns:1.2fr 1fr 1fr;grid-template-rows:210px 210px;gap:12px}
+.gallery-item{border:0;cursor:zoom-in;background-size:cover;background-position:center;transition:filter .3s,transform .3s}
+.gallery-item:hover{filter:brightness(.9);transform:scale(.99)}
+.gallery-one{grid-row:span 2;background-image:url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85")}
+.gallery-two{background-image:url("https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=800&q=85")}
+.gallery-three{background-image:url("https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=85")}
+.gallery-four{grid-column:2/4;background-image:url("https://images.unsplash.com/photo-1529636798458-92182e662485?auto=format&fit=crop&w=1000&q=85")}
+.photo-note{font-size:9px;color:#a59b8f}
+.rsvp-form{max-width:480px;margin:35px auto 0;text-align:left}
+.rsvp-form label{display:block;font-size:10px;letter-spacing:.5px;color:var(--muted);margin-bottom:17px}
+.rsvp-form input,.rsvp-form select,.rsvp-form textarea{display:block;width:100%;margin-top:7px;padding:13px 14px;background:var(--paper);border:1px solid var(--line);border-radius:0;color:var(--ink);outline:none;font-size:12px}
+.rsvp-form input:focus,.rsvp-form select:focus,.rsvp-form textarea:focus{border-color:var(--gold)}
+.rsvp-form .button{width:100%;margin-top:5px}.button-dark{background:var(--ink);color:white}.button-dark:hover{background:var(--gold-dark)}
+.form-note{text-align:center;font-size:9px;color:#a59b8f;margin-top:12px}
+.gift{background:#eee7dc}
+.bank-card{max-width:330px;margin:35px auto 0;padding:28px;background:linear-gradient(135deg,#fffdf8,#e9dfcf);border:1px solid #d6c5a9;box-shadow:0 12px 35px #58482b12;text-align:left}
+.bank-name{font-size:11px;letter-spacing:2px;color:var(--gold-dark);font-weight:600}.account-number{font:30px var(--serif);letter-spacing:2px;margin:15px 0 0}.bank-card p:not(.account-number){font-size:10px;color:var(--muted)}
+.copy-button{margin-top:20px;border:1px solid var(--gold);background:transparent;color:var(--gold-dark);padding:9px 13px;font-size:9px;cursor:pointer}
+.gift-thanks{font-size:10px;color:var(--gold-dark);min-height:22px;margin-top:10px}
+.closing{background:var(--paper);padding-bottom:85px}.closing-copy{max-width:480px;margin:0 auto;color:var(--muted);font-size:12px}.closing-salam{font:italic 20px/1.5 var(--serif);margin:35px 0;color:#78684f}.signature{font:italic 54px var(--serif);font-weight:400;margin:25px 0 8px}.signature span{color:var(--gold)}
+footer{text-align:center;padding:22px;font-size:8px;letter-spacing:2px;color:#a69a89;background:var(--ivory)}
+.lightbox{position:fixed;inset:0;background:#1e1a17ed;z-index:100;display:none;align-items:center;justify-content:center;padding:25px}.lightbox.show{display:flex}.lightbox img{max-width:95%;max-height:85vh;object-fit:contain}.lightbox button{position:absolute;top:15px;right:22px;background:none;border:0;color:white;font-size:40px;cursor:pointer}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:650px){
+ .top-nav{height:56px}.nav-links{gap:12px}.nav-links a{font-size:8px;letter-spacing:.4px}.nav-brand{font-size:22px}
+ .section{padding:75px 20px}.intro{padding-top:85px;padding-bottom:85px}
+ .couple-grid{grid-template-columns:1fr;gap:28px}.ampersand{font-size:35px;line-height:1}
+ .portrait{width:min(72%,250px)}.event-grid{grid-template-columns:1fr;max-width:390px}
+ .gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 150px 150px;gap:8px}
+ .gallery-one{grid-row:span 2}.gallery-four{grid-column:1/3}
+ .quote-inner p{font-size:24px}.cover-frame{inset:12px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
+/* ARABIC TYPOGRAPHY */
+.arabic-text {
+    font-family: "Amiri", "Times New Roman", serif;
+    direction: rtl;
+    text-align: center;
+    color: #b08d57;
+    font-size: 32px;
+    line-height: 2;
+    margin: 18px auto;
+    font-weight: 400;
+}
+
+.quran-arabic {
+    font-size: 28px;
+    line-height: 2.2;
+    margin-bottom: 20px;
+}
+
+.closing-arabic {
+    font-size: 30px;
+    max-width: 650px;
+    margin: 25px auto;
+}
+
+@media (max-width: 600px) {
+    .arabic-text {
+        font-size: 25px;
+    }
+
+    .quran-arabic {
+        font-size: 22px;
+    }
+
+    .closing-arabic {
+        font-size: 24px;
+    }
+}

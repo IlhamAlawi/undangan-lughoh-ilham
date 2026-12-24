@@ -1,0 +1,1 @@
+Letakkan file MP3 yang Anda punya izin untuk gunakan di folder ini dengan nama background.mp3.
