@@ -1,0 +1,27 @@
+
+{
+  "id": "/undangan-lughoh-ilham/planner/",
+  "name": "Wedding Planner L & I",
+  "short_name": "Wedding Planner",
+  "description": "Wedding Planner Lughoh & Ilham",
+  "start_url": "/undangan-lughoh-ilham/planner/",
+  "scope": "/undangan-lughoh-ilham/planner/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f8f3eb",
+  "theme_color": "#f8f3eb",
+  "icons": [
+    {
+      "src": "../assets/icons/wedding-planner-li.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../assets/icons/wedding-planner-li.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
